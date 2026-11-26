@@ -1,0 +1,207 @@
+id = "zek/zek-lyric"
+name = "ZEK-lyric 1.1.2"
+version = "1.1.2"
+plugin_api = 52
+author = "ZEK"
+license = "GPL-3.0-only"
+icon = "music"
+description = "MPRIS desktop lyrics with smooth transitions, custom colors and a 32-band visualizer."
+tags = ["music", "lyrics", "desktop"]
+dependencies = ["python3", "cava"]
+
+[[service]]
+id = "mpris-listener"
+entry = "service.luau"
+
+[[desktop_widget]]
+id = "lyrics"
+entry = "widget.luau"
+
+[[setting]]
+key = "online"
+type = "bool"
+label_key = "settings.online"
+default = true
+
+[[setting]]
+key = "lyrics_dir"
+type = "folder"
+label_key = "settings.lyrics_dir"
+default = "~/Music/Lyrics"
+
+[[setting]]
+key = "lrc_file"
+type = "file"
+label_key = "settings.lrc_file"
+default = ""
+
+[[setting]]
+key = "font_size"
+type = "int"
+label_key = "settings.font_size"
+default = 44
+min = 20
+max = 96
+
+[[setting]]
+key = "width"
+type = "int"
+label_key = "settings.width"
+default = 620
+min = 280
+max = 1200
+
+[[setting]]
+key = "animation_ms"
+type = "int"
+label_key = "settings.animation_ms"
+default = 480
+min = 100
+max = 1200
+
+[[setting]]
+key = "offset_ms"
+type = "int"
+label_key = "settings.offset_ms"
+default = 0
+min = -10000
+max = 10000
+
+[[setting]]
+key = "reduced_motion"
+type = "bool"
+label_key = "settings.reduced_motion"
+default = false
+
+[[setting]]
+key = "hide_idle"
+type = "bool"
+label_key = "settings.hide_idle"
+default = false
+
+[[setting]]
+key = "demo"
+type = "bool"
+label_key = "settings.demo"
+default = false
+
+[[setting]]
+key = "color_mode"
+type = "select"
+label_key = "settings.color_mode"
+default = "solid"
+options = [{value = "solid", label_key = "settings.solid"}, {value = "gradient", label_key = "settings.gradient"}]
+
+[[setting]]
+key = "lyric_color"
+type = "color"
+label_key = "settings.lyric_color"
+default = "primary"
+
+[[setting]]
+key = "lyric_color_end"
+type = "color"
+label_key = "settings.lyric_color_end"
+default = "error"
+
+[[setting]]
+key = "show_translation"
+type = "bool"
+label_key = "settings.show_translation"
+default = true
+
+[[setting]]
+key = "translation_size"
+type = "int"
+label_key = "settings.translation_size"
+default = 26
+min = 12
+max = 64
+
+# Presentation controls in the desktop widget inspector; instance values take precedence.
+
+[[desktop_widget.setting]]
+key = "color_mode"
+type = "select"
+label_key = "settings.color_mode"
+default = "solid"
+options = [{value = "solid", label_key = "settings.solid"}, {value = "gradient", label_key = "settings.gradient"}]
+
+[[desktop_widget.setting]]
+key = "lyric_color"
+type = "color"
+label_key = "settings.lyric_color"
+default = "primary"
+
+[[desktop_widget.setting]]
+key = "lyric_color_end"
+type = "color"
+label_key = "settings.lyric_color_end"
+default = "error"
+
+[[desktop_widget.setting]]
+key = "font_size"
+type = "int"
+label_key = "settings.font_size"
+default = 44
+min = 20
+max = 96
+
+[[desktop_widget.setting]]
+key = "show_translation"
+type = "bool"
+label_key = "settings.show_translation"
+default = true
+
+[[desktop_widget.setting]]
+key = "translation_size"
+type = "int"
+label_key = "settings.translation_size"
+default = 26
+min = 12
+max = 64
+
+
+
+
+
+
+
+[[setting]]
+key = "hide_when_not_playing"
+type = "bool"
+label_key = "settings.hide_when_not_playing"
+default = false
+
+[[desktop_widget.setting]]
+key = "hide_when_not_playing"
+type = "bool"
+label_key = "settings.hide_when_not_playing"
+default = false
+
+[[desktop_widget.setting]]
+key = "width"
+type = "int"
+label_key = "settings.width"
+default = 620
+min = 280
+max = 1200
+
+[[setting]]
+key = "audio_visualizer"
+type = "bool"
+label_key = "settings.audio_visualizer"
+default = false
+
+[[desktop_widget.setting]]
+key = "audio_visualizer"
+type = "bool"
+label_key = "settings.audio_visualizer"
+default = false
+
+# Uses the same instance key as the desktop editor's panel background toggle.
+[[desktop_widget.setting]]
+key = "background"
+type = "bool"
+label_key = "settings.background"
+default = true

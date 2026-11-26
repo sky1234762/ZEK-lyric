@@ -1,0 +1,22 @@
+{
+  "settings.online": "在线匹配歌词（LRCLIB → 网易云，发送曲名及歌手）",
+  "settings.lyrics_dir": "本地 LRC 目录",
+  "settings.lrc_file": "指定 LRC 文件（优先于自动匹配）",
+  "settings.font_size": "歌词字号",
+  "settings.width": "组件宽度",
+  "settings.animation_ms": "换行动画时长（毫秒）",
+  "settings.offset_ms": "歌词提前量（毫秒）",
+  "settings.reduced_motion": "减少动画",
+  "settings.hide_idle": "没有播放器时隐藏",
+  "settings.demo": "预览动画（原创示例歌词）",
+  "settings.color_mode": "歌词渲染模式",
+  "settings.solid": "单色",
+  "settings.gradient": "双色渐变（从左到右）",
+  "settings.lyric_color": "歌词颜色 / 渐变起始色",
+  "settings.lyric_color_end": "渐变结束色",
+  "settings.show_translation": "显示中文译词（来源提供时）",
+  "settings.translation_size": "中文译词字号",
+  "settings.hide_when_not_playing": "未播放或暂停时自动隐藏",
+  "settings.audio_visualizer": "面板背景音频可视化（32 频段）",
+  "settings.background": "面板背景（包含音频可视化）"
+}

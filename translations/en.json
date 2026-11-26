@@ -1,0 +1,22 @@
+{
+  "settings.online": "Online lyrics (LRCLIB, then NetEase; sends track metadata)",
+  "settings.lyrics_dir": "Local LRC folder",
+  "settings.lrc_file": "Override LRC file",
+  "settings.font_size": "Font size",
+  "settings.width": "Width",
+  "settings.animation_ms": "Transition duration (ms)",
+  "settings.offset_ms": "Lyrics advance (ms)",
+  "settings.reduced_motion": "Reduced motion",
+  "settings.hide_idle": "Hide when idle",
+  "settings.demo": "Animation demo",
+  "settings.color_mode": "Lyric color mode",
+  "settings.solid": "Solid",
+  "settings.gradient": "Two-color gradient (left to right)",
+  "settings.lyric_color": "Lyric color / gradient start",
+  "settings.lyric_color_end": "Gradient end",
+  "settings.show_translation": "Show Chinese translation when available",
+  "settings.translation_size": "Translation font size",
+  "settings.hide_when_not_playing": "Automatically hide when stopped or paused",
+  "settings.audio_visualizer": "Background audio visualizer (32 bands)",
+  "settings.background": "Panel background (includes visualizer)"
+}
